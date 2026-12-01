@@ -22,7 +22,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |9)| | Unlocking corporate control of cognition |
 |10)| | Economic Bubble circle jerk |
 |11)| | Devaluation of Artistic Creation |
-|12)| | Shifting accountability from Businesses' and CEO’s to LLMs |
+|12)| | [Shifting accountability](https://carey.jhu.edu/news/fault-lines-health-care-ai-part-two-whos-responsible-when-ai-gets-it-wrong) from Businesses' and CEO’s to LLMs |
 |13)| | Recursive self improvement being a goal post instead of a lab experiment. |
 |14)| | Rapid development of resource hungry Datacenters |
 |15)| | Automated Killing Machines used in the military industrial complex. |
