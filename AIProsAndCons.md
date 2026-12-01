@@ -14,7 +14,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |5)| Software tool replacement offsetting decades of development and licensing revenue | Devaluation of Artistic Creation |
 |6)| Automation of Jobs| Automation of Jobs |
 |7)| | Expansion of and rapid consumption of Fossil fuels|
-|8)| | Turning [Billionaires](https://youtu.be/now0emhNT4A) into Trillionaires |
+|8)| | Turning [Billionaires](https://youtu.be/now0emhNT4A?t=1017) into Trillionaires |
 |9)| | Unlocking corporate control of cognition |
 |10)| | Economic Bubble circle jerk |
 |11)| | Software tool replacement offsetting decades of development and licensing revenue |
