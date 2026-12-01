@@ -20,7 +20,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |7)| | Expansion of and rapid consumption of Fossil fuels|
 |8)| | Turning [Billionaires](https://youtu.be/now0emhNT4A?t=1017) into Trillionaires |
 |9)| | Unlocking corporate control of cognition |
-|10)| | Economic Bubble circle jerk |
+|10)| | [Economic Bubble circle jerk](https://youtu.be/4FZy1lBNykA?t=1232) |
 |11)| | Devaluation of Artistic Creation |
 |12)| | [Shifting accountability](https://carey.jhu.edu/news/fault-lines-health-care-ai-part-two-whos-responsible-when-ai-gets-it-wrong) from Businesses' and CEO’s to LLMs |
 |13)| | Recursive self improvement being a goal post instead of a lab experiment. |
