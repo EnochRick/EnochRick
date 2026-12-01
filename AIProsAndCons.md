@@ -15,7 +15,7 @@
 |14)| | Recursive self improvement being a goal post instead of a lab experiment. |
 |15)| | Rapid development of resource hungry Datacenters |
 |16)| | Automated Killing Machines used in the military industrial complex. |
-|17)| | Automation of Social Engineering & Lowering the bar for Deepfakes |
+|17)| | Automation of Social Engineering & Lowering the bar for Deepfakes / voice cloning |
 |18)| | Trust-Erosion of Information in society "_thats AI_" |
 |19)| | The new (and likely imaginary) cold war with China |
 |20)| | [The destruction of physical books for feeding LLMs](https://www.forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why/)  |
