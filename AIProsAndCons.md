@@ -18,4 +18,7 @@
 |17)| | Automation of Social Engineering & Lowering the bar for Deepfakes |
 |18)| | Trust-Erosion of Information in society "_thats AI_" |
 |19)| | The new (and likely imaginary) cold war with China |
+|20)| | [The destruction of physical books for feeding LLMs](https://www.forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why/)  |
+|21)| | The pacifier in the mouth of the technical community as now anyone can prompt code into existence | 
+
 
