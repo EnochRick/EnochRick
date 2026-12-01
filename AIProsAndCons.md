@@ -1,7 +1,7 @@
 # This is not a troll.
 
 To me, it feels like we have this technology and folks are very much aware of a few downsides, but only really looking at [what they can get from it for themselves](https://youtu.be/now0emhNT4A?t=1064) without considering the broader implications for our collective future.  I want to actually get on board with AI but I feel like a lot of my professional friends are saying (and I am exaggerating... a little bit here, but honestly to me, not by much...) 
-> "I have this genie and it grants my (programming) wishes, but every time I use it, a puppy is murdered on the other side of the planet. But its not my puppy.  And its far away, so check out this new code I wrote..."
+> "I have this genie and it grants my (programming) wishes, but every time I use it, a puppy is murdered on the other side of the planet. But its not my puppy.  And its far away, so check out this new code I had my agents write..."
 
 I want to have a list here of pro's that outweigh the cons. Is that possible? Hit me up if you got things I can add to this list on either side, but man it feels very imbalanced right now and like [man bear pig](https://www.youtube.com/watch?v=0AW4nSq0hAc) I feel like everyone is ignoring how _super cereal_ this moment is and how we need to solve the cons before we move forward... 
 
