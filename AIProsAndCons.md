@@ -3,7 +3,7 @@
 To me, it feels like we have this technology and folks are very much aware of a few downsides, but only really looking at what they can get from it for themselves without considering the broader implications for our collective future.  I want to actually get on board with AI but I feel like a lot of my professional friends are saying
 > "I have this genie and it grants my (programming) wishes, but every time I use it, a puppy is murdered on the other side of the planet. But its not my puppy.  And its far away, so check out this new code I wrote..."
 
-I want to have a list here of pro's that outweigh the cons. Is that possible? Hit me up if you got things I can add to this list on either side, but man it feels very imbalanced right now and like [man bear pig](https://www.youtube.com/watch?v=0AW4nSq0hAc) i feel like everyone is ignoring how _super cereal_ this moment is and how we need to solve the cons before we move forward... 
+I want to have a list here of pro's that outweigh the cons. Is that possible? Hit me up if you got things I can add to this list on either side, but man it feels very imbalanced right now and like [man bear pig](https://www.youtube.com/watch?v=0AW4nSq0hAc) I feel like everyone is ignoring how _super cereal_ this moment is and how we need to solve the cons before we move forward... 
 
 |#|# Positive sides of AI| # Negative Sides of AI|
 |-|---------------------|-----------------------|
@@ -24,7 +24,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |16)| | Automated Killing Machines used in the military industrial complex. |
 |17)| | Automation of Social Engineering & Lowering the bar for Deepfakes / voice cloning |
 |18)| | Trust-Erosion of Information in society "_thats AI_" |
-|19)| | The new (and likely imaginary) cold war with China |
+|19)| | The new (and likely imaginary) [cold war with China](https://youtu.be/now0emhNT4A?t=839) |
 |20)| | [The destruction of physical books for feeding LLMs](https://www.forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why/)  |
 |21)| | The pacifier in the mouth of the technical community as now anyone can prompt code into existence | 
 
