@@ -27,7 +27,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |15)| | Rapid development of resource hungry Datacenters |
 |16)| | Automated Killing Machines used in the military industrial complex. |
 |17)| | Automation of [Social Engineering](https://www.youtube.com/watch?v=Z6_ENp_fO_Y) & Lowering the bar for Deepfakes / voice cloning |
-|18)| | Trust-Erosion of Information in society "_thats AI_" |
+|18)| | Trust-Erosion of Information in society "_that's AI_" |
 |19)| | The new (and likely imaginary) [cold war with China](https://youtu.be/now0emhNT4A?t=839) |
 |20)| | [The destruction of physical books for feeding LLMs](https://www.forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why/)  |
 |21)| | The pacifier in the mouth of the technical community as now anyone can prompt code into existence | 
