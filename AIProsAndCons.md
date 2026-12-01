@@ -16,3 +16,4 @@
 |15)| | Rapid development of resource hungry Datacenters |
 |16)| | Automated Killing Machines used in the military industrial complex. |
 |17)| | Automation of Social Engineering & Lowering the bar for Deepfakes |
+|18)| | Erosion of Trust in information in society |
