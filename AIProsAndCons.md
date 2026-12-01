@@ -17,3 +17,5 @@
 |16)| | Automated Killing Machines used in the military industrial complex. |
 |17)| | Automation of Social Engineering & Lowering the bar for Deepfakes |
 |18)| | Trust-Erosion of Information in society "_thats AI_" |
+|19)| | The new cold war with China |
+
