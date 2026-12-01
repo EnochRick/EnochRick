@@ -12,13 +12,13 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |2)| Software Vulnerability Discovery | [Automated Software Vulnerability Exploitation](https://www.youtube.com/watch?v=ujkD4SxPKOI) |
 |3)| Easier Format Conversion | Societal Cognitive offloading |
 |4)| Healthcare cancer Identification| Distribution of State Actor-like Skillsets for Hacking |
-|5)| Software tool replacement offsetting decades of development and licensing revenue | Devaluation of Artistic Creation |
+|5)| Software tool replacement offsetting decades of development and licensing revenue | Software tool replacement offsetting decades of development and licensing revenue |
 |6)| Automation of Jobs| Automation of Jobs |
 |7)| | Expansion of and rapid consumption of Fossil fuels|
 |8)| | Turning [Billionaires](https://youtu.be/now0emhNT4A?t=1017) into Trillionaires |
 |9)| | Unlocking corporate control of cognition |
 |10)| | Economic Bubble circle jerk |
-|11)| | Software tool replacement offsetting decades of development and licensing revenue |
+|11)| | Devaluation of Artistic Creation |
 |13)| | Shifting accountability from Businesses' and CEO’s to LLMs |
 |14)| | Recursive self improvement being a goal post instead of a lab experiment. |
 |15)| | Rapid development of resource hungry Datacenters |
