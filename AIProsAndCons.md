@@ -12,7 +12,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |2)| Software Vulnerability Discovery | [Automated Software Vulnerability Exploitation](https://www.youtube.com/watch?v=ujkD4SxPKOI) |
 |3)| Easier Format Conversion | Societal Cognitive offloading |
 |4)| Healthcare cancer Identification| Distribution of State Actor-like Skillsets for Hacking |
-|5)| Software tool replacement offsetting decades of development and licensing revenue | Software tool replacement offsetting decades of development and licensing revenue |
+|5)| [Software tool replacement](https://www.youtube.com/watch?v=fr0WIIZxvx0) offsetting decades of development and licensing revenue | [Software tool replacement](https://www.youtube.com/watch?v=fr0WIIZxvx0) offsetting decades of development and licensing revenue |
 |6)| Automation of Jobs| Automation of Jobs |
 |7)| | Expansion of and rapid consumption of Fossil fuels|
 |8)| | Turning [Billionaires](https://youtu.be/now0emhNT4A?t=1017) into Trillionaires |
