@@ -25,7 +25,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |12)| | [Shifting accountability](https://carey.jhu.edu/news/fault-lines-health-care-ai-part-two-whos-responsible-when-ai-gets-it-wrong) from Businesses' and CEO’s to LLMs |
 |13)| | Recursive self improvement being a goal post instead of a lab experiment. |
 |14)| | Rapid development of resource hungry Datacenters |
-|15)| | Automated Killing Machines used in the military industrial complex. |
+|15)| | [Automated Killing Machines](https://www.anduril.com/) used in the [military industrial complex](https://www.cbsnews.com/video/palmer-luckey-future-of-warfare-60-minutes-video-2025-05-18/). |
 |16)| | Automation of [Social Engineering](https://www.youtube.com/watch?v=Z6_ENp_fO_Y) & Lowering the bar for Deepfakes / voice cloning |
 |17)| | Trust-Erosion of Information in society "_that's AI_" |
 |18)| | The new (and likely imaginary) [cold war with China](https://youtu.be/now0emhNT4A?t=839) |
