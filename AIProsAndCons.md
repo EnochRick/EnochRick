@@ -16,7 +16,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |3)| Easier Format Conversion | [Societal Cognitive offloading](https://www.apa.org/monitor/2026/07-08/ai-job-skills-thinking) |
 |4)| Healthcare cancer Identification| [Distribution of State Actor-like Skillsets for Hacking](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) |
 |5)| [Software tool replacement](https://www.youtube.com/watch?v=fr0WIIZxvx0) offsetting decades of development and licensing revenue | [Software tool replacement](https://www.youtube.com/watch?v=fr0WIIZxvx0) offsetting decades of development and licensing revenue |
-|6)| Automation of Jobs| Automation of Jobs |
+|6)| [Automation of Jobs](https://mitsloan.mit.edu/ideas-made-to-matter/ai-boosts-worker-productivity-does-translate-to-final-outputs)| [Automation of Jobs](https://www.reuters.com/business/world-at-work/companies-cutting-jobs-investments-shift-toward-ai-2026-10-22/) |
 |7)| [Potential to solve complex Math problems](https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai) | Expansion of and rapid consumption of Fossil fuels|
 |8)| | Turning [Billionaires](https://youtu.be/now0emhNT4A?t=1017) into Trillionaires |
 |9)| | Unlocking corporate control of cognition |
