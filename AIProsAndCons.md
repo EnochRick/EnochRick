@@ -19,7 +19,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |6)| [Automation of Jobs](https://mitsloan.mit.edu/ideas-made-to-matter/ai-boosts-worker-productivity-does-translate-to-final-outputs)| [Automation of Jobs](https://www.reuters.com/business/world-at-work/companies-cutting-jobs-investments-shift-toward-ai-2026-10-22/) |
 |7)| [Potential to solve complex Math problems](https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai) | Expansion of and rapid consumption of Fossil fuels|
 |8)| Summarization  and note taking / large meetings / text | Turning [Billionaires](https://youtu.be/now0emhNT4A?t=1017) into Trillionaires |
-|9)| | Unlocking corporate control of cognition |
+|9)| Personal Assistant for Email/Task organization | Unlocking corporate control of cognition |
 |10)| | [Economic Bubble circle jerk](https://youtu.be/4FZy1lBNykA?t=1232) |
 |11)| | Devaluation of Artistic Creation |
 |12)| | [Shifting accountability](https://carey.jhu.edu/news/fault-lines-health-care-ai-part-two-whos-responsible-when-ai-gets-it-wrong) from Businesses' and CEO’s to LLMs |
