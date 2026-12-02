@@ -14,7 +14,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |1)| Faster Code Generation| Faster Code Generation |
 |2)| Software Vulnerability Discovery | [Automated Software Vulnerability Exploitation](https://www.youtube.com/watch?v=ujkD4SxPKOI) |
 |3)| Easier Format Conversion | [Societal Cognitive offloading](https://www.apa.org/monitor/2026/07-08/ai-job-skills-thinking) |
-|4)| Healthcare cancer Identification| [Distribution of State Actor-like Skillsets for Hacking](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) |
+|4)| Healthcare cancer Identification| Automated Claim Denial (Untied Healthcare) |
 |5)| [Software tool replacement](https://www.youtube.com/watch?v=fr0WIIZxvx0) offsetting decades of development and licensing revenue | [Software tool replacement](https://www.youtube.com/watch?v=fr0WIIZxvx0) offsetting decades of development and licensing revenue |
 |6)| [Automation of Jobs](https://mitsloan.mit.edu/ideas-made-to-matter/ai-boosts-worker-productivity-does-translate-to-final-outputs)| [Automation of Jobs](https://www.reuters.com/business/world-at-work/companies-cutting-jobs-investments-shift-toward-ai-2026-10-22/) |
 |7)| [Potential to solve complex Math problems](https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai) | Expansion of and rapid consumption of Fossil fuels|
@@ -32,5 +32,5 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |19)| | [The destruction of physical books for feeding LLMs](https://www.forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why/)  |
 |20)| | [The death of encryption](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) |
 |21)| | The pacifier in the mouth of the technical community as now anyone can prompt code into existence | 
-
+|22)| | [Distribution of State Actor-like Skillsets for Hacking](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/)| 
 
