@@ -27,7 +27,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |14)| | Rapid development of resource hungry Datacenters |
 |15)| | [Automated Killing Machines](https://www.anduril.com/) used in the [military industrial complex](https://www.cbsnews.com/video/palmer-luckey-future-of-warfare-60-minutes-video-2025-05-18/). |
 |16)| | Automation of [Social Engineering](https://www.youtube.com/watch?v=Z6_ENp_fO_Y) & Lowering the bar for Deepfakes / voice cloning |
-|17)| | Trust-Erosion of Information in society "_that's AI_" |
+|17)| | Trust-Erosion of Information in society, The term "_that's AI_" means "that looks like 💩"|
 |18)| | The new (and likely imaginary) [cold war with China](https://youtu.be/now0emhNT4A?t=839) |
 |19)| | [The destruction of physical books for feeding LLMs](https://www.forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why/)  |
 |20)| | [The death of encryption](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) |
