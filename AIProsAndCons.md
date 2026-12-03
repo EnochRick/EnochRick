@@ -31,6 +31,9 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |18)| | The new (and likely imaginary) [cold war with China](https://youtu.be/now0emhNT4A?t=839) |
 |19)| | [The destruction of physical books for feeding LLMs](https://www.forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why/)  |
 |20)| | [The death of encryption](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) |
-|21)| | The pacifier in the mouth of the technical community as now anyone can prompt code into existence | 
+|21)| |  [Datacenters are absorbing a disproportionate share of global memory capacity, creating a global DRAM shortage](https://www.jpmorgan.com/insights/global-research/artificial-intelligence/dram-memory-shortage-from-ai)| 
 |22)| | [Distribution of State Actor-like Skillsets for Hacking](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/)| 
+|23)| | [Water contamination for communities](https://www.theguardian.com/us-news/2026/sep/08/us-datacenters-wastewater-pollution)|
+
+This list also helps remove the pacifier in the mouth of the technical community and the mental gymnastics they play to justify accelerating the adoption of AI into their workflows.  You need to ask yourself, what trade-off are you ok making for this? 
 
