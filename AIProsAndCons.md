@@ -38,3 +38,64 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 
 This list also helps remove the pacifier in the mouth of the technical community and the mental gymnastics they play to justify accelerating the adoption of AI into their workflows.  You need to ask yourself, what trade-off are you ok making for this? 
 
+## I asked claude to weigh it:
+# Weighted pros and cons of AI
+ 
+I haven't opened the linked sources, and several are dated after my reliable knowledge (mid-2026). So these scores come from my general knowledge of AI and the claims in the row labels. Where a score depends on a claim I couldn't verify, I've marked it.
+ 
+**Scale:** 0 = detriment to humanity, 5 = neutral, 10 = positive for humanity.
+ 
+**How I scored:** each item is rated 0-10 on its long-run effect on humanity, weighing magnitude, breadth, reversibility, and how plausible the effect is. Irreversible, civilization-scale risks score lower than harms that can be corrected.
+ 
+## Positives
+ 
+| # | Item | Score | Rationale |
+|---|------|-------|-----------|
+| 1 | Faster code generation | 6.5 | Real productivity gain, but benefits mostly accrue to those who already build software |
+| 2 | Vulnerability discovery | 6.5 | Strong defensive value, but offense can use the same capability |
+| 3 | Easier format conversion | 5.5 | Convenient but minor in the big picture |
+| 4 | Cancer identification | 8.5 | Direct, measurable lives saved; the clearest net good on the list |
+| 5 | Software tool replacement | 5.5 | Lowers costs and barriers, but the effect is mostly economic redistribution |
+| 6 | Job automation (productivity) | 6.0 | Potential abundance, but the MIT link suggests gains don't always reach final output |
+| 7 | Complex math problems | 7.0 | Potentially large for science, *if* the Riemann claim holds up (unverified) |
+| 8 | Summarization/note-taking | 5.5 | Useful, small |
+| 9 | Personal assistant | 5.5 | Useful, small |
+ 
+## Negatives
+ 
+| # | Item | Score | Rationale |
+|---|------|-------|-----------|
+| 1 | Faster code generation | 4.0 | Insecure code, technical debt, skill erosion |
+| 2 | Automated exploitation | 2.5 | Scales attacks on critical infrastructure |
+| 3 | Cognitive offloading | 3.0 | Slow, society-wide, hard to reverse |
+| 4 | Automated claim denial | 2.5 | Direct harm to the sick, with weak recourse |
+| 5 | Tool replacement | 4.5 | Disruptive but largely a market reshuffle |
+| 6 | Job automation | 3.0 | Painful transition without safety nets; severity depends on policy |
+| 7 | Fossil fuel expansion | 3.5 | Real climate cost, but depends on energy mix and efficiency trends |
+| 8 | Billionaires to trillionaires | 2.5 | Extreme concentration of power |
+| 9 | Corporate control of cognition | 2.5 | Gatekeeping of how people think and learn |
+| 10 | Economic bubble | 4.0 | Painful but recoverable, and infrastructure survives |
+| 11 | Devaluation of art | 4.0 | Cultural loss, but human art persists |
+| 12 | Shifting accountability | 2.5 | Erodes the basis of responsibility and legal recourse |
+| 13 | Recursive self-improvement as goal | 1.5 | Low-probability but potentially irreversible and catastrophic |
+| 14 | Rapid datacenter buildout | 4.0 | Overlaps with 7, 21, 23, 24 |
+| 15 | Autonomous weapons | 1.5 | Lowers the cost of killing, risks escalation, and removes human judgment |
+| 16 | Social engineering/deepfakes | 2.5 | Fraud at scale, hard to defend against |
+| 17 | Trust erosion | 2.0 | Corrodes shared reality, which democracy and science depend on |
+| 18 | Cold war with China | 3.0 | Arms-race dynamics hurt safety, though the rivalry's reality is debated |
+| 19 | Book destruction | 4.5 | Loses physical copies, but mostly of already-digitized, non-unique works |
+| 20 | Death of encryption | 2.5 | See caveat 3 below |
+| 21 | DRAM shortage | 4.5 | Raises costs, but likely temporary |
+| 22 | State-level hacking skills for everyone | 2.5 | Overlaps with 2 |
+| 23 | Water contamination | 3.5 | Real local harm, fixable with regulation |
+| 24 | Eminent domain relocations | 4.0 | Serious for those affected, limited in scope |
+ 
+## Caveats for being scientific
+ 
+1. **Don't average the columns.** The raw means are about 6.3 for positives and 3.1 for negatives, but that's misleading. There are 24 negatives vs. 9 positives, and the list has no weights for likelihood or tail risk. Items 13 and 15 could dominate the outcome, while items 3, 8, and 9 are never-ending background harms.
+2. **You're double-counting.** Items 7, 14, 21, 23, and 24 are all one cluster, datacenter buildout. Items 2 and 22 are both about offensive hacking. Merging these would give a fairer tally.
+3. **Item 20 isn't really about AI.** The NSA link is about *quantum* computing threats to encryption. Unless you're arguing AI accelerates quantum or cryptanalysis, it's mis-attributed.
+4. **Positives are thin on long-term upside.** Things like accelerated drug discovery, materials and energy research, and education access are missing, and they may be where the biggest positives lie. A fair list would include them, even if you end up skeptical.
+5. **These are my judgments, not data.** For a more rigorous version, have a few other people score independently and compare spreads. Items with high disagreement are the ones that need evidence.
+ 
+
