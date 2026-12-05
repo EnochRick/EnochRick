@@ -23,7 +23,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |10)| | [Economic Bubble circle jerk](https://youtu.be/4FZy1lBNykA?t=1232) |
 |11)| | Devaluation of Artistic Creation |
 |12)| | [Shifting accountability](https://carey.jhu.edu/news/fault-lines-health-care-ai-part-two-whos-responsible-when-ai-gets-it-wrong) from Businesses' and CEO’s to LLMs |
-|13)| | Recursive self improvement being a goal post instead of a lab experiment. |
+|13)| | [Recursive self improvement being a goal post instead of a lab experiment.](https://www.scientificamerican.com/article/heres-why-ai-may-be-extremely-dangerous-whether-its-conscious-or-not/) |
 |14)| | Rapid development of resource hungry Datacenters |
 |15)| | [Automated Killing Machines](https://www.anduril.com/) used in the [military industrial complex](https://www.cbsnews.com/video/palmer-luckey-future-of-warfare-60-minutes-video-2025-05-18/). |
 |16)| | Automation of [Social Engineering](https://www.youtube.com/watch?v=Z6_ENp_fO_Y) & Lowering the bar for Deepfakes / voice cloning |
