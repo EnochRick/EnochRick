@@ -14,7 +14,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |1)| Faster Code Generation| Faster Code Generation |
 |2)| Software Vulnerability Discovery | [Automated Software Vulnerability Exploitation](https://www.youtube.com/watch?v=ujkD4SxPKOI) |
 |3)| Easier Format Conversion | [Societal Cognitive offloading](https://www.apa.org/monitor/2026/07-08/ai-job-skills-thinking) |
-|4)| Healthcare cancer Identification| Automated Claim Denial (Untied Healthcare) |
+|4)| Healthcare cancer Identification| Automated Claim Denial ([Untied Healthcare}(https://www.cbsnews.com/news/unitedhealth-lawsuit-ai-deny-claims-medicare-advantage-health-insurance-denials/) |
 |5)| [Software tool replacement](https://www.youtube.com/watch?v=fr0WIIZxvx0) offsetting decades of development and licensing revenue | [Software tool replacement](https://www.youtube.com/watch?v=fr0WIIZxvx0) offsetting decades of development and licensing revenue |
 |6)| [Automation of Jobs](https://mitsloan.mit.edu/ideas-made-to-matter/ai-boosts-worker-productivity-does-translate-to-final-outputs)| [Automation of Jobs](https://www.reuters.com/business/world-at-work/companies-cutting-jobs-investments-shift-toward-ai-2026-10-22/) |
 |7)| [Potential to solve complex Math problems](https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai) | Expansion of and rapid consumption of Fossil fuels|
