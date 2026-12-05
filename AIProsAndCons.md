@@ -24,7 +24,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |11)| | Devaluation of Artistic Creation |
 |12)| | [Shifting accountability](https://carey.jhu.edu/news/fault-lines-health-care-ai-part-two-whos-responsible-when-ai-gets-it-wrong) from Businesses' and CEO’s to LLMs |
 |13)| | [Recursive self improvement being a goal post instead of a lab experiment.](https://www.scientificamerican.com/article/heres-why-ai-may-be-extremely-dangerous-whether-its-conscious-or-not/) |
-|14)| | Rapid development of resource hungry Datacenters |
+|14)| | [Rapid development of resource hungry Datacenters](https://www.npr.org/2026/09/21/nx-s1-5927288/data-center-election-voters-ai) |
 |15)| | [Automated Killing Machines](https://www.anduril.com/) used in the [military industrial complex](https://www.cbsnews.com/video/palmer-luckey-future-of-warfare-60-minutes-video-2025-05-18/). |
 |16)| | Automation of [Social Engineering](https://www.youtube.com/watch?v=Z6_ENp_fO_Y) & Lowering the bar for Deepfakes / voice cloning |
 |17)| | Trust-Erosion of Information in society, The term "_that's AI_" means "that looks like 💩"|
