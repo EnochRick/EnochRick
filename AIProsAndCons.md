@@ -17,7 +17,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |4)| Healthcare cancer Identification| Automated Claim Denial ([Untied Healthcare](https://www.cbsnews.com/news/unitedhealth-lawsuit-ai-deny-claims-medicare-advantage-health-insurance-denials/)) |
 |5)| [Software tool replacement](https://www.youtube.com/watch?v=fr0WIIZxvx0) offsetting decades of development and licensing revenue | [Software tool replacement](https://www.youtube.com/watch?v=fr0WIIZxvx0) offsetting decades of development and licensing revenue |
 |6)| [Automation of Jobs](https://mitsloan.mit.edu/ideas-made-to-matter/ai-boosts-worker-productivity-does-translate-to-final-outputs)| [Automation of Jobs](https://www.reuters.com/business/world-at-work/companies-cutting-jobs-investments-shift-toward-ai-2026-10-22/) |
-|7)| [Potential to solve complex Math problems](https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai) | Expansion of and rapid consumption of Fossil fuels|
+|7)| [Potential to solve complex Math problems](https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai) | [Expansion of and rapid consumption of Fossil fuels](https://unu.edu/sites/default/files/2026-10/UNU-INWEH-Report-The_Env_Cost_of_AI-2026.pdf)|
 |8)| Summarization  and note taking / large meetings / text | Turning [Billionaires](https://youtu.be/now0emhNT4A?t=1017) into Trillionaires |
 |9)| Personal Assistant for Email/Task organization | Unlocking corporate control of cognition |
 |10)| | [Economic Bubble circle jerk](https://youtu.be/4FZy1lBNykA?t=1232) |
