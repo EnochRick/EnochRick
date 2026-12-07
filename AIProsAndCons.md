@@ -39,7 +39,7 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 This list also helps remove the pacifier in the mouth of the technical community and the mental gymnastics they play to justify accelerating the adoption of AI into their workflows.  You need to ask yourself, what trade-off are you ok making for this? 
 
 ## I asked claude to weigh it:
-# Weighted pros and cons of AI
+# Weighted pros and cons of AI - its response:
  
 I haven't opened the linked sources, and several are dated after my reliable knowledge (mid-2026). So these scores come from my general knowledge of AI and the claims in the row labels. Where a score depends on a claim I couldn't verify, I've marked it.
  
