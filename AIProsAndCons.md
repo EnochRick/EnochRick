@@ -20,11 +20,11 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |7)| [Potential to solve complex Math problems](https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai) | [Expansion of and rapid consumption of Fossil fuels](https://unu.edu/sites/default/files/2026-10/UNU-INWEH-Report-The_Env_Cost_of_AI-2026.pdf)|
 |8)| Summarization  and note taking / large meetings / text | Turning [Billionaires](https://youtu.be/now0emhNT4A?t=1017) into Trillionaires |
 |9)| Personal Assistant for Email/Task organization | Unlocking corporate control of cognition |
-|10)| | [Economic Bubble circle jerk](https://youtu.be/4FZy1lBNykA?t=1232) |
-|11)| | Devaluation of Artistic Creation |
+|10)| Potential to accelerate education  | [Economic Bubble circle jerk](https://youtu.be/4FZy1lBNykA?t=1232) |
+|11)| Acceleration of Drug Discovery | Acceleration of Bioweapon development |
 |12)| | [Shifting accountability](https://carey.jhu.edu/news/fault-lines-health-care-ai-part-two-whos-responsible-when-ai-gets-it-wrong) from Businesses' and CEO’s to LLMs |
 |13)| | [Recursive self improvement being a goal post instead of a lab experiment.](https://www.scientificamerican.com/article/heres-why-ai-may-be-extremely-dangerous-whether-its-conscious-or-not/) |
-|14)| | [Rapid development of resource hungry Datacenters](https://www.npr.org/2026/09/21/nx-s1-5927288/data-center-election-voters-ai) |
+|14)| Acceleration of Materials Research | [Rapid development of resource hungry Datacenters](https://www.npr.org/2026/09/21/nx-s1-5927288/data-center-election-voters-ai) |
 |15)| | [Automated Killing Machines](https://www.anduril.com/) used in the [military industrial complex](https://www.cbsnews.com/video/palmer-luckey-future-of-warfare-60-minutes-video-2025-05-18/). |
 |16)| | Automation of [Social Engineering](https://www.youtube.com/watch?v=Z6_ENp_fO_Y) & Lowering the bar for Deepfakes / voice cloning |
 |17)| | Trust-Erosion of Information in society, The term "_that's AI_" means "that looks like 💩"|
@@ -33,8 +33,9 @@ I want to have a list here of pro's that outweigh the cons. Is that possible? Hi
 |20)| | [The death of encryption](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) |
 |21)| |  [Datacenters are absorbing a disproportionate share of global memory capacity, creating a global DRAM shortage](https://www.jpmorgan.com/insights/global-research/artificial-intelligence/dram-memory-shortage-from-ai)| 
 |22)| | [Distribution of State Actor-like Skillsets for Hacking](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/)| 
-|23)| | [Water contamination for communities](https://www.theguardian.com/us-news/2026/sep/08/us-datacenters-wastewater-pollution)|
+|23)| Acceleration of Energy Research | [Water contamination for communities](https://www.theguardian.com/us-news/2026/sep/08/us-datacenters-wastewater-pollution)|
 |24)| | [Eminent Domain forced relocation for Datacenter buildouts](https://www.cbsnews.com/news/georgia-power-ai-data-centers-eminent-domain/)
+|25)| |  Devaluation of Artistic Creation |
 
 This list also helps remove the pacifier in the mouth of the technical community and the mental gymnastics they play to justify accelerating the adoption of AI into their workflows.  You need to ask yourself, what trade-off are you ok making for this? 
 
@@ -95,7 +96,7 @@ I haven't opened the linked sources, and several are dated after my reliable kno
 1. **Don't average the columns.** The raw means are about 6.3 for positives and 3.1 for negatives, but that's misleading. There are 24 negatives vs. 9 positives, and the list has no weights for likelihood or tail risk. Items 13 and 15 could dominate the outcome, while items 3, 8, and 9 are never-ending background harms.
 2. **You're double-counting.** Items 7, 14, 21, 23, and 24 are all one cluster, datacenter buildout. Items 2 and 22 are both about offensive hacking. Merging these would give a fairer tally.
 3. **Item 20 isn't really about AI.** The NSA link is about *quantum* computing threats to encryption. Unless you're arguing AI accelerates quantum or cryptanalysis, it's mis-attributed.
-4. **Positives are thin on long-term upside.** Things like accelerated drug discovery, materials and energy research, and education access are missing, and they may be where the biggest positives lie. A fair list would include them, even if you end up skeptical.
+4. **Positives are thin on long-term upside.** Things like accelerated drug discovery, materials and energy research, and education access are missing, and they may be where the biggest positives lie. A fair list would include them, even if you end up skeptical. - RS Added - need Links
 5. **These are my judgments, not data.** For a more rigorous version, have a few other people score independently and compare spreads. Items with high disagreement are the ones that need evidence.
  
 
