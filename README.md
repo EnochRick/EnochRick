@@ -6,7 +6,7 @@ If you see anything here that might need some help or have suggestions for me, f
 
 I am currently working for [Albireo Energy](https://www.albireoenergy.com/solutions/beyond-analytics/) where I continue to attack the built environment's carbon footprint with a team of programmers that I am proud to be a part of. 
 
-Cheers, EnochRick. 
+Cheers, Rick. 
 
 
 ## Some of my writing:
